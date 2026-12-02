@@ -4,7 +4,7 @@
 
 <img src="https://file.garden/axBDygCR3WVNvM4h/ab4cb1aba5a2e59211a4ec0fcbb49ec3.gif" width=250>
 
-##### $\textcolor{#C26606}{\text{" “An oppressive government is more to be feared than a tiger.” "}}$
+##### $\textcolor{#C26606}{\text{"An oppressive government is more to be feared than a tiger."}}$
 
 <img src="https://file.garden/axBDygCR3WVNvM4h/219cfa11948aed5ae71b0d7d7b0afa4e.gif" width=250>
 
