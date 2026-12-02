@@ -10,7 +10,7 @@
 
 #### linkzzzz '''' sign if u're kewl :T
 
-[ATA](https://lesbianeus.atabook.org/) <img src="https://file.garden/axBDygCR3WVNvM4h/Untitled%20Design%20(8).png" style="vertical-align: middle" width=30>‎‎ [STRAWP](https://cyrified.straw.page) <img src="https://file.garden/axBDygCR3WVNvM4h/Untitled%20Design%20(8).png" style="vertical-align: middle" width=30>‎‎ [TWT](https://twitter.com/lesbianeus)
+[ATA](https://lesbianeus.atabook.org/) <img src="https://file.garden/axBDygCR3WVNvM4h/Untitled%20Design%20(8).png" style="margin-top: 15px;" width=30>‎‎ [STRAWP](https://cyrified.straw.page) <img src="https://file.garden/axBDygCR3WVNvM4h/Untitled%20Design%20(8).png" style="margin-top: 15px;" width=30>‎‎ [TWT](https://twitter.com/lesbianeus)
 
 <details>
   <summary> ≽^- ˕ -^≼ </summary>
